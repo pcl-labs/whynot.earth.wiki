@@ -1,5 +1,5 @@
 Follow our journey on social media: 
 
-Twitch - [paulchrisluke](https://twitch.tv/paulchrisluke)
-Instagram - [paulchrisluke](https://www.instagram.com/paulchrisluke/) | [whynot.earth](https://www.instagram.com/whynot.earth/)
+**Twitch** - [paulchrisluke](https://twitch.tv/paulchrisluke)  
+**Instagram** - [paulchrisluke](https://www.instagram.com/paulchrisluke/) | [whynot.earth](https://www.instagram.com/whynot.earth/)
 LinkedIn - [Paul Chris Luke](https://www.linkedin.com/in/paulchrisluke/)

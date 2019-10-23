@@ -51,7 +51,7 @@ Why Not Earth is dedicated to providing powerful digital marketing solutions to 
 
 ## Career
 Besides contributing developers, we all need the following in our team: 
-* Copywriter
-* Video Editor
-* .net Programmer
-* Marketing Strategist
+* [Copywriter](https://github.com/whynotearth/whynot.earth/wiki/Careers#video-editor)
+* [Video Editor](https://github.com/whynotearth/whynot.earth/wiki/Careers#video-editor)
+* [.net Programmer](https://github.com/whynotearth/whynot.earth/wiki/Careers#video-editor)
+* [Marketing Strategist](https://github.com/whynotearth/whynot.earth/wiki/Careers#video-editor)

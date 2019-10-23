@@ -50,7 +50,7 @@ Why Not Earth is dedicated to providing powerful digital marketing solutions to 
 * [Meredith Core](https://github.com/orgs/whynotearth/projects/4)
 
 ## Career
-Besides contributing developers, we all need the following in our team: 
+Here at Why Not Earth we're always in need of people helping out. However, there are a few more permanent positions we need to fill for a couple of roles at this time:
 * [Copywriter](https://github.com/whynotearth/whynot.earth/wiki/Careers#video-editor)
 * [Video Editor](https://github.com/whynotearth/whynot.earth/wiki/Careers#video-editor)
 * [.net Programmer](https://github.com/whynotearth/whynot.earth/wiki/Careers#video-editor)

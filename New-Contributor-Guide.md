@@ -1,4 +1,4 @@
-# Welcome to the shinta-mani-wild wiki!
+# I want to help!
 Of course everyone wants to help out, that's why you're here. 
 
 Here's how it goes here: 

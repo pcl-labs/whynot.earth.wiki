@@ -9,8 +9,12 @@
 * [Multi-touch attribution in digital marketing, and why you should stop caring about it.](https://becominghuman.ai/multi-touch-attribution-in-digital-marketing-and-why-you-should-stop-caring-about-it-d246ef773990)
 
 
+
 ## Sometimes we learn from others:
 * [Netflix Culture: Freedom and Responsibility](https://www.slideshare.net/nolensan/netflixorganizationalculture-131001173045phpapp02)
+
+* [Everything I Know About Style Guides, Design Systems, and Component Libraries](https://leerob.io/blog/style-guides-component-libraries-design-systems/)
+
 
 
 ## Here are some technical resources we recommend...so you can help out:

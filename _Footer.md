@@ -1,4 +1,4 @@
-Follow our journey on social media: 
+## Follow our journey on social media: 
 
 **Twitch** - [paulchrisluke](https://twitch.tv/paulchrisluke)  
 **Instagram** - [paulchrisluke](https://www.instagram.com/paulchrisluke/) | [whynot.earth](https://www.instagram.com/whynot.earth/)  

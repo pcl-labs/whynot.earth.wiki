@@ -1,4 +1,4 @@
-## # Who are we 
+## Who are we 
 
 We are a team of problem-solvers driven by the shared belief that it is possible to create a difference in the tech and the real world outside of the structure of large tech corporations. Everyone deserves good software, not just the big boys. Consisting of both employees and volunteers, our team members are not restricted by traditional corporate hierarchy or lifestyles. 
 

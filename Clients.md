@@ -1,7 +1,6 @@
 * ## [vKirirom Pine Resort](https://vkirirom.com/)  
   [Design](https://www.figma.com/file/ZCcD4RV58FowzVvWdVmY4a/Airbnb-Dark-mode-by-PaulChrisLuke?node-id=0%3A1)
 
-
 * ## [Shinta Mani Wild](https://shintamaniwild.com/)   
 
   [Design](https://www.figma.com/file/SiFZE7hhRKx2fWmrfZ3uy2RO/Shinta-Mani-Wild?node-id=0%3A1)  
@@ -10,8 +9,10 @@
 * ## [Bensley.com](https://github.com/orgs/whynotearth/projects/5)  
   [Design](https://www.figma.com/file/SIKQhrHGcCUaaJVI014bKORb/Bensley?node-id=1188%3A159)
 
-* ## Fauna In Focus
-
+* ## Fauna In Focus  
+  Through discovery, education and media, Fauna in Focus is building a new generation of nature lovers and conservation leaders across Cambodia.
 
 * ## Rehash Trash  
+  Rehash Trash is a female empowerment, skills-training and environmental clean-up initiative all in one. Through imaginative upcycling solutions to Cambodia’s plastic pollution, we employ marginalised Khmer women to create products of value, so they can support their families and transform their lives.  
+
   [Design](https://www.figma.com/file/PHE7pjDyjOeBfsKS8WZowm/Ecommerce?node-id=1%3A4)

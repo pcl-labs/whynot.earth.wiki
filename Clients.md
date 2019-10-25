@@ -6,7 +6,7 @@
 * ## [Shinta Mani Wild](https://shintamaniwild.com/)   
 
   [Design](https://www.figma.com/file/SiFZE7hhRKx2fWmrfZ3uy2RO/Shinta-Mani-Wild?node-id=0%3A1)  
-  [Project](https://github.com/orgs/whynotearth/projects/1)
+  [Project](https://github.com/orgs/whynotearth/projects/1)  
   [Staging Site](https://elegant-perlman-ff2d63.netlify.com/)
 
 * ## [Bensley.com](https://github.com/orgs/whynotearth/projects/5)  

@@ -180,6 +180,9 @@ Which will give you a link that you can use in a browser to test locally.
 
 ![image](https://user-images.githubusercontent.com/5694308/67066677-cc39a480-f19d-11e9-9dc5-bb0c69e10c82.png)
 
+The Why Not Earth repo does the same thing, but has a different set of dependancies: 
+![image](https://user-images.githubusercontent.com/5694308/67552640-a714db00-f735-11e9-92bc-10fd2468b1c7.png)
+
 
 ## Create A Branch
 Github uses _**branches**_ to manage all those changes that are happening from difference sources. These branches helps you version control your project by separating into different work spaces for different purposes. 

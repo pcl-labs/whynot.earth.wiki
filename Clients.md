@@ -1,4 +1,4 @@
-Why Not Earth provides clients with a variety of services, from Google Adwords assistance to a complete technological overhaul. Our clients are organizations and companies who recognize that the most up to date technological strategy can vastly increase the performance of a business or an organization. 
+Why Not Earth provides clients with a variety of services, from Google Adwords assistance to a complete technological overhaul. Our clients are organizations and companies who recognize that the most up-to-date technological strategy can vastly increase the performance of a project. 
 
 * ## [vKirirom Pine Resort](https://vkirirom.com/)  
   National Park Resort in Kirirom, Cambodia. Partially operated by students of Kirirom Institute of Technology, this vacation spot is an opportunity both for visitors to reconnect with nature and for students to develop practical technical and administrative experiences.  

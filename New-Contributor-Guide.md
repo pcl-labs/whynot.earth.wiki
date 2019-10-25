@@ -14,6 +14,7 @@ This guide is to help people understand how to use git so they can help us creat
 - [Get Started](#get-started)
 - [Set Up](#set-up)
   * [What is Git? What is GitHub?](#what-is-git--what-is-github-)
+  * [Crash Course in Terminal](#crash-course-in-terminal)
   * [Downloading and Installing Git](#downloading-and-installing-git)
   * [Setting Up Git](#setting-up-git)
 - [Contributing](#contributing)
@@ -68,12 +69,26 @@ To get started, you only need a few simple ingredients:
 
 To get a GitHub account, go to [here](https://github.com/pricing) and create a free account. 
 
+## Crash Course in Terminal
+
+A **_command line_**, also called _**terminal**_, is basically an interface that allows you to move around and do things on your computer without your mouse.  
+![image](https://user-images.githubusercontent.com/5694308/66992238-aa83e300-f0f3-11e9-8ae1-02b0bed1e314.png)
+
+You can open files, you can download things, whatever. Here's the thing. I'm not an expert. I know how to get from one place to another and do git things. I'm sure it does a hell of a lot more. Meh. 
+
+In this guide we use command line as an intermediate between your computer and git.
+
+If you're helping on a project, make sure that you've navigated to your **_local repo_** (should just be a file in your computer), or you won't be able to access your files or start a local server.  
+
+[Mac Terminal Cheat Sheet](https://skillcrush.com/wp-content/uploads/2016/04/1a-TerminalCommandsCheatsheetMac.pdf)  
+[Linux Cheat Sheet](https://skillcrush.com/wp-content/uploads/2016/04/1a-TerminalCommandsCheatsheetMac.pdf)  
+[Windows/UNIX Cheat Sheet](https://gist.github.com/jonlabelle/e8ba94cd29b8f63fd7dd3c4f95c1d210)  
+
 ## Downloading and Installing Git
 To use _**Git**_, you have to download it on your computer first. [Download Git here. ](https://git-scm.com/downloads)
 Just follow the instructions to install it on your computer. 
 
 If you are using a Macbook, your terminal might already have Git installed. 
-
 
 ## Setting Up Git
 Check that your git is successfully installed by running this in _**command line**_: 
@@ -139,7 +154,16 @@ Wow. Your very own copy. You did it.
 
 ## Launch Local Server
 
-Our project includes some dependencies that you have to download in order for you to help with the project. So, in your terminal, first run this to install all the necessary files: 
+Next up, if you're not already in the folder, navigate in _**terminal/command line**_ to your local repo. Depending on where you put it, it should be somewhere in your local user files.  
+
+![image](https://user-images.githubusercontent.com/5694308/67547754-77db7b00-f6ef-11e9-8779-b13828ba861c.png)
+
+Each of our projects include some dependencies that you have to download in order for you to help with the project. Some of them are different, depending on which project we're working on. Make sure you check the README file when you're starting to help out on a project, because we have it in there for each project.
+
+For example, Shinta Mani Wild has this setup in the README: 
+![image](https://user-images.githubusercontent.com/5694308/67547982-c8bc9500-f72a-11e9-940e-7a31a0bd1192.png)
+
+So, in your terminal, first run this to install all the necessary files: 
 ```
 yarn install
 ```
@@ -279,7 +303,7 @@ If you've accidentally closed that window, or if you've stopped working for a bi
 ```
 yarn run serve
 ```
-again so your local server starts up again. 
+again so your local server starts up again. Remember to navigate to your local repo folder first in terminal before you try to run the local server!
 
 ## Push Changes
 So far you've only been doing everything on your branch in your local repo. _**Pushing**_ your branch into your Github fork turns your edits into reality. Without doing this step you won't be able to make a pull request and your changes won't happen. 

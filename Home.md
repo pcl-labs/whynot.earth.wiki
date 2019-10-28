@@ -49,6 +49,12 @@ Why Not Earth is dedicated to providing powerful digital marketing solutions to 
 * [vKirirom](https://github.com/orgs/whynotearth/projects/2)
 * [Meredith Core](https://github.com/orgs/whynotearth/projects/4)
 
+# Want to work with us? 
+Let us know what service you're interested in: 
+* [SEO](https://paulchrisluke.typeform.com/to/GYZegG)
+* [Website Production](https://paulchrisluke.typeform.com/to/HODPOE)
+* [Digital Marketing](https://paulchrisluke.typeform.com/to/kprMvI)
+
 ## Career
 Here at Why Not Earth we're always in need of people helping out. However, there are a few more permanent positions we need to fill for a couple of roles at this time:
 * [Copywriter](https://github.com/whynotearth/whynot.earth/wiki/Careers#video-editor)

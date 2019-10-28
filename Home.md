@@ -55,3 +55,5 @@ Here at Why Not Earth we're always in need of people helping out. However, there
 * [Video Editor](https://github.com/whynotearth/whynot.earth/wiki/Careers#video-editor)
 * [.net Programmer](https://github.com/whynotearth/whynot.earth/wiki/Careers#video-editor)
 * [Marketing Strategist](https://github.com/whynotearth/whynot.earth/wiki/Careers#video-editor)
+
+If you're interested in becoming part of the team, let us know [here](https://paulchrisluke.typeform.com/to/TNDX88)!

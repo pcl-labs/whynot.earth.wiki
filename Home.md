@@ -4,7 +4,7 @@
 Why Not Earth is a marketing agency with a philanthropic streak. Besides providing world-class digital development, tech training, and AI-based marketing campaigns for our clients, we also donate these services in support of social and environmental NGOs around the world. Why Not Earth does the tech that helps you make Earth a better place to live.
 
 ## Our Mission
-Why Not Earth is dedicated to providing powerful digital marketing solutions to people, projects and programs around the world, regardless of their size. By providing best-in-class AI-based marketing and tach training, we believe that we can help make the Earth a better place for everyone.
+Why Not Earth is dedicated to providing powerful digital marketing solutions to people, projects and programs around the world, regardless of their size. By providing best-in-class AI-based marketing and tech training, we believe that we can help make the Earth a better place for everyone.
 
 ## Meet Our Team!
 * #### [Paul Chris Luke](https://github.com/paulchrisluke) - CEO 

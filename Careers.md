@@ -17,8 +17,10 @@ Code. Programming. Hello World.
 
 
 ## Copywriter
-We're bad at writing. 
+We're bad at writing. Please help. 
 
 
+## Creative Director
+What is art?
 
 

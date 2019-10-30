@@ -62,5 +62,6 @@ Here at Why Not Earth we're always in need of people helping out. However, there
 * [.net Programmer](https://github.com/whynotearth/whynot.earth/wiki/Careers#.net-programmer)
 * [Marketing Strategist](https://github.com/whynotearth/whynot.earth/wiki/Careers#marketing-strategist)
 * [Creative Director](https://github.com/whynotearth/whynot.earth/wiki/Careers#creative-director)
+* [Adobe After Effects Wizard](https://github.com/whynotearth/whynot.earth/wiki/Careers#adobe-after-effects-wizard)
 
 If you're interested in becoming part of the team, let us know [here](https://paulchrisluke.typeform.com/to/TNDX88)!

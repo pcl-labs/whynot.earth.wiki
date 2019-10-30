@@ -34,7 +34,7 @@ We are looking for a talented and motivated Creative Director to lead our compan
 
 As the Creative Director, you will work closely with the graphic design and marketing department to deliver engaging content that meets the expectations of our customers. You should be extremely creative, dedicated, and possess excellent written and verbal communication skills.
 
-What is art? We dont' know, but you do. 
+What is art? We don't know, but you do. 
 
 
 ## Adobe After Effects Wizard

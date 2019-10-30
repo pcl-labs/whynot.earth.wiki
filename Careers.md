@@ -3,6 +3,10 @@ Here at Why Not Earth we're always in need of people helping out. However, there
 #### If you're interested in joining the team by volunteering or filling a position, let's chat [here](https://paulchrisluke.typeform.com/to/TNDX88).
 
 ## Video Editor
+We are looking for a talented video editor to assemble recorded footage into a finished project that matches director’s vision and is suitable for broadcasting.
+
+Ultimately, as a film and video editor, you should be able to bring sight and sound together in order to tell a cohesive story.
+
 We just need someone to put all of Chris's rambly videos together in cohesive storytelling. Not too bad, right?
 
 

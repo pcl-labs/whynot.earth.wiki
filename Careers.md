@@ -30,7 +30,11 @@ I had to copy that last bit from the internet. We're bad at writing. Please help
 
 
 ## Creative Director
-What is art?
+We are looking for a talented and motivated Creative Director to lead our company's creative department. The successful candidate must possess excellent leadership qualities, with the ability to maximize the talents of their team.
+
+As the Creative Director, you will work closely with the graphic design and marketing department to deliver engaging content that meets the expectations of our customers. You should be extremely creative, dedicated, and possess excellent written and verbal communication skills.
+
+What is art? We dont' know, but you do. 
 
 
 ## Adobe After Effects Wizard

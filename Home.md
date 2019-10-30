@@ -57,9 +57,10 @@ Let us know what service you're interested in:
 
 ## Career
 Here at Why Not Earth we're always in need of people helping out. However, there are a few more permanent positions we need to fill for a couple of roles at this time:
-* [Copywriter](https://github.com/whynotearth/whynot.earth/wiki/Careers#video-editor)
+* [Copywriter](https://github.com/whynotearth/whynot.earth/wiki/Careers#copywriter)
 * [Video Editor](https://github.com/whynotearth/whynot.earth/wiki/Careers#video-editor)
-* [.net Programmer](https://github.com/whynotearth/whynot.earth/wiki/Careers#video-editor)
-* [Marketing Strategist](https://github.com/whynotearth/whynot.earth/wiki/Careers#video-editor)
+* [.net Programmer](https://github.com/whynotearth/whynot.earth/wiki/Careers#.net-programmer)
+* [Marketing Strategist](https://github.com/whynotearth/whynot.earth/wiki/Careers#marketing-strategist)
+* [Creative Director](https://github.com/whynotearth/whynot.earth/wiki/Careers#creative-director)
 
 If you're interested in becoming part of the team, let us know [here](https://paulchrisluke.typeform.com/to/TNDX88)!

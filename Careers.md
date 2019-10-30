@@ -11,6 +11,7 @@ We just need someone to put all of Chris's rambly videos together in cohesive st
 
 
 ## .net Programmer
+https://media.giphy.com/media/UcK7JalnjCz0k/giphy.gif
 Code. Programming. Hello World. 
 
 

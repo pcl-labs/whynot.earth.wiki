@@ -18,7 +18,11 @@ Ultimately, you should be able to increase our market share and ensure brand con
 
 
 ## Copywriter
-We're bad at writing. Please help. 
+We are currently searching for a creative Copywriter who is dedicated to crafting excellent original content. Copywriters will work with others to better understand project expectations, produce content with the needs of the client or employer in mind, participate in the brainstorming process, and conduct research to develop or support writing. You should also be prepared to assist with other creative processes, such as the visual element selection process.
+
+To be a successful Copywriter, you should have exceptional writing and research skills and the ability to adapt to the varying needs of your clients or companies. You should be punctual, motivated, and detail-oriented.
+
+I had to copy that last bit from the internet. We're bad at writing. Please help. 
 
 
 ## Creative Director

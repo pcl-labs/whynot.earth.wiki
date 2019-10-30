@@ -24,6 +24,6 @@ We're bad at writing. Please help.
 What is art?
 
 
-## Adobe After Effects GENIUS
+## Adobe After Effects Wizard
 WE WANT TO MAKE THINGS MOVE!!!
 

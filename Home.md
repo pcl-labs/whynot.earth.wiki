@@ -43,7 +43,7 @@ Why Not Earth is dedicated to providing powerful digital marketing solutions to 
     Maria sustains herself on coffee, cigarettes, and russian coldness. Which is a pretty weird contrast considering she spends most of her time drawing cute animals and filling up balloons for school activities in Cambodia. 
     >“She gives really great advice I seldom follow.” - Chris
 
-## Our Current Projects
+## [Our Current Projects](https://github.com/whynotearth/whynot.earth/wiki/Clients)
 * [Shinta Mani Wild](https://github.com/orgs/whynotearth/projects/1)
 * [Bensley.com](https://github.com/orgs/whynotearth/projects/5)
 * [vKirirom](https://github.com/orgs/whynotearth/projects/2)
@@ -55,7 +55,7 @@ Let us know what service you're interested in:
 * [Website Production](https://paulchrisluke.typeform.com/to/HODPOE)
 * [Digital Marketing](https://paulchrisluke.typeform.com/to/kprMvI)
 
-## Career
+## [Career](https://github.com/whynotearth/whynot.earth/wiki/Careers)
 Here at Why Not Earth we're always in need of people helping out. However, there are a few more permanent positions we need to fill for a couple of roles at this time:
 * [Copywriter](https://github.com/whynotearth/whynot.earth/wiki/Careers#copywriter)
 * [Video Editor](https://github.com/whynotearth/whynot.earth/wiki/Careers#video-editor)

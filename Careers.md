@@ -13,8 +13,12 @@ We just need someone to put all of Chris's rambly videos together in cohesive st
 
 ## .net Programmer
 ![image](https://media.giphy.com/media/UcK7JalnjCz0k/giphy.gif)  
-Code. Programming. Hello World. 
 
+Our primary product is our .net api, [meredith-core](https://github.com/orgs/whynotearth/projects/4). She was originally piloted as a software I built for my previous company, a large marketing agency. We had 15 clients, all with large amounts of ad spend and users coming through multiple unique landing pages per day. I needed a way to figure out how to produce thousands of unique landing pages, linked with the correct data tracking, and conversion metrics, all with a small team of 3 devs. Terri was born. Meredith-core is an opensource and different take on that approach. She builds custom web apps with intergrations with stripe, google, facebook, and all most other thigns businesses need to run an effective marketing campaign and webapp online. Always opensource and maintained, our goal is to make a useful marketing engine, comparable to the enterprise level software I built before, but for medium/small businesses and opensource.
+
+Your role would be to manage the creation of endpoints to connect data inserted via our CMS into our postgres database and vice verse. Integrations with various marketing API's like facebook and google are also possible, at various experience levels.
+
+Our .net maintainer is active in discord and git, and always available for questions. 
 
 
 ## Marketing Strategist 

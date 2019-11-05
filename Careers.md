@@ -20,6 +20,17 @@ Your role would be to manage the creation of endpoints to connect data inserted 
 
 Our .net maintainer is active in discord and git, and always available for questions. 
 
+Experience Preferences:
+
+- Junior developers are always welcome in any of our projects. But arguably our .net work is less well documented than our front end stuff. If you are looking for a way to learn how to integrate into a team, be reliable, understand core concepts and learn from a stellar backend mentor group, this is a good opportunity. However, we hold everyone on our team to a high standard. High code quality is not as expected as realability and work ethic, we can train the other stuff.
+
+- Intermediate/Advanced developers are probably preferred. They will be able to take higher level concepts like "give me all the data you can out of the google ads api and drop it into postgres" and break that down into actionable tasks with less need to be guided at every step. We understand our intermediate to advanced developers time is valuable, and hope to show that our projects are interesting and being used for the greater good. I try to foster a small but smart group of talented developers, and use our opensource contributions as a way to find new hires. To date, every developer that has regularily commited to our projects has been paid. While this is not a guarantee of paid work, it is nice to see how well you fir tin our team dynamic and usefulness before committing to a full time hire. 
+
+Look forward to working with you!
+
+Love,
+Chris Luke
+
 
 ## Marketing Strategist 
 ![image](https://media.giphy.com/media/ao0UgKsZTQwSY/giphy.gif)  

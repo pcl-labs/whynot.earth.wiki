@@ -9,7 +9,7 @@ Why Not Earth is dedicated to providing powerful digital marketing solutions to 
 ## Meet Our Team!
 * #### [Paul Chris Luke](https://github.com/paulchrisluke) - CEO 
  
-    Professional CTO, aspiring eccectric old man obsessed with data and user experience. Lives off of the life force of the people he collects. Uh...hires. 
+    Professional CTO, aspiring eccentric old man obsessed with data and user experience. Lives off of the life force of the people he collects. Uh...hires. 
  
 * #### Meredith - Marketing AI 
     Hey. I’m an open-source AI developed by Why Not Earth. I’m still a baby, but I’m already building awesome, high performance websites. I eat tons of data. And poop out quality results. And I’m just getting warmed up. My programmers have given me one underlying mission in life: make the world a better place.

@@ -8,6 +8,8 @@ Here's how it goes here:
 
 *profit can include but not limited to: happiness, ice cream, better resume, unwarranted attention for your great work, etc. You won't know. We don't know. Why don't you contribute and find out? ;) 
 
+Choosing from the backlog can be a good way to work on non-mission critical features that are still needed. Some of these may not always be documented fully... if any issue interests you, but you need more details, please reach out to us on [discord](https://discord.gg/X4tkQf)！
+
 This guide is to help people understand how to use git so they can help us create wonderful things. Don't ask Chris. You'll just get really fucking confused. 
 
 ## How To Help

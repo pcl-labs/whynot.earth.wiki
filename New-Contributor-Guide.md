@@ -400,6 +400,6 @@ Go get your cookie reward from Chris. Then go back to the project and look for m
 # EXTRA
 Here are some suggested resources to get up and running with Vue.js faster:  
 
-[Vue Crash Course Video](https://www.youtube.com/watch?v=Wy9q22isx3U&t=371s)
-[Vuex Crash Course Video](https://www.youtube.com/watch?v=5lVQgZzLMHc)
-[Vue and Tailwind CSS short and sweet Tutorial](https://dev.to/lukeocodes/using-tailwind-css-with-vue-js-b1b)
+[Vue Crash Course Video](https://www.youtube.com/watch?v=Wy9q22isx3U&t=371s)</br>
+[Vuex Crash Course Video](https://www.youtube.com/watch?v=5lVQgZzLMHc)</br>
+[Vue and Tailwind CSS short and sweet Tutorial](https://dev.to/lukeocodes/using-tailwind-css-with-vue-js-b1b)</br>

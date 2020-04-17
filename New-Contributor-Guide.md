@@ -33,7 +33,7 @@ This guide is to help people understand how to use git so they can help us creat
   * [Delete the Branch](#delete-the-branch)
   * [Done!](#done-)
 - [Congrats, you've contributed to Why Not Earth!](#congrats--you-ve-contributed-to-why-not-earth-)
-- [EXTRA](#extra)
+- [EXTRA Vue and Tailwind CSS Resources](#extra)
 
 # Get Started
 Here at Why Not Earth we have many projects going on at once. So, we use Github to manage our code and our project progress. Look. Shinta Mani Wild has its own project management board, right [here](https://github.com/orgs/whynotearth/projects/1). 

@@ -187,7 +187,7 @@ The Why Not Earth repo does the same thing, but has a different set of dependanc
 
 
 ## Create A Branch
-Github uses _**branches**_ to manage all those changes that are happening from difference sources. These branches helps you version control your project by separating into different work spaces for different purposes. 
+Github uses _**branches**_ to manage all those changes that are happening from different sources. These branches help you version control your project by separating them into different work spaces for different purposes. 
 
 The default, central branch of every project is called the **_master_** branch. Ultimately, all the code for features that needs to be in the project is going to end up in the _**master**_ branch. _However_, we can't have someone make a mistake that completely **DESTROYS** the master code, no no no no no. 
 
@@ -216,8 +216,9 @@ It should look something like this:
 
 Now, _change-name_, the branch you just created, exists, but only in your local repository. So at this point, Github (and the rest of the team) doesn't know this branch exists. Later on, you'll need to **_push_** this branch so other people can see that you're doing great work. 
 
-For our projects, we use an "x-y-z" naming scheme for our branches. X is the issue number, Y is the action (add, fix, hotfix, change, remove, security), and Z is the subject. 
-For example: 224-fix-scrollbar-in-iphone would be an AMAZING branch name. Do that. 
+For our projects, we use an "x-y-z" naming scheme for our branches. X is the issue number, Y is the action (add, fix, hotfix, change, remove, security), and Z is the subject. For example: 224-fix-scrollbar-in-iphone would be an AMAZING branch name. Do this: 
+
+[https://github.com/whynotearth/foodouken.com/blob/master/CONTRIBUTING.md]
 
 ## Pull Up-to-Date Changes 
 

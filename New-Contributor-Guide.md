@@ -218,7 +218,7 @@ Now, _change-name_, the branch you just created, exists, but only in your local 
 
 For our projects, we use an "x-y-z" naming scheme for our branches. X is the issue number, Y is the action (add, fix, hotfix, change, remove, security), and Z is the subject. For example: 224-fix-scrollbar-in-iphone would be an AMAZING branch name. Do this: 
 
-https://github.com/whynotearth/foodouken.com/blob/master/CONTRIBUTING.md
+[Branch Naming Conventio](https://github.com/whynotearth/foodouken.com/blob/master/CONTRIBUTING.md)
 
 ## Pull Up-to-Date Changes 
 

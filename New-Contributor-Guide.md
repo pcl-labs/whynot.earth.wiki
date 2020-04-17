@@ -33,6 +33,7 @@ This guide is to help people understand how to use git so they can help us creat
   * [Delete the Branch](#delete-the-branch)
   * [Done!](#done-)
 - [Congrats, you've contributed to Why Not Earth!](#congrats--you-ve-contributed-to-why-not-earth-)
+- [EXTRA](#extra)
 
 # Get Started
 Here at Why Not Earth we have many projects going on at once. So, we use Github to manage our code and our project progress. Look. Shinta Mani Wild has its own project management board, right [here](https://github.com/orgs/whynotearth/projects/1). 
@@ -395,3 +396,10 @@ You're officially done! Go look at your contribution and celebrate as you like. 
 
 # Congrats, you've contributed to Why Not Earth! 
 Go get your cookie reward from Chris. Then go back to the project and look for more issues to help with. We've got tons of work <3 
+
+# EXTRA
+Here are some suggested resources to get up and running with Vue.js faster:  
+
+[Vue Crash Course Video](https://www.youtube.com/watch?v=Wy9q22isx3U&t=371s)
+[Vuex Crash Course Video](https://www.youtube.com/watch?v=5lVQgZzLMHc)
+[Vue and Tailwind CSS short and sweet Tutorial](https://dev.to/lukeocodes/using-tailwind-css-with-vue-js-b1b)

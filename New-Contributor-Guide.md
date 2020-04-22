@@ -407,6 +407,7 @@ https://stackoverflow.com/questions/44770836/editing-a-branch-in-git
 In your local work directory enter:
 
 git fetch origin "branch name from github you wish to make changes to"
+
 git checkout "branch name from github you wish to make changes to"
 
 Then do your edits, follow steps previously covered in the guide(add & commit) and when finished do:

@@ -394,7 +394,11 @@ Here's an example of me deleting a branch I misspelled.
 
 # Fetch
 
-Ok so now you are GIT expert! You will have at some point, for one reason or another, deleted the branch you are working on locally. That's great if you no longer need it.  However, at some point, possibly during a code review,  you'll be asked to make some changes to your code.  "Great news, there's no better way to learn! -Chris". Thank you, senior dev overlords!
+Ok so now you are GIT expert! You will have at some point, for one reason or another, deleted the branch you are working on locally. That's great if you no longer need it.  However, at some point, possibly during a code review,  you'll be asked to make some changes to your code.  
+
+"Great news, there's no better way to learn! -Chris". 
+
+Thank you, senior dev overlords!
 
 Instead of creating a new branch and pollute the git process environment with an unnecessary NEW branch,  use "fetch" to get the branch in question to push your changes to.  
 

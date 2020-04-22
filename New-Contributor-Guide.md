@@ -31,6 +31,7 @@ This guide is to help people understand how to use git so they can help us creat
   * [Push Changes](#push-changes)
   * [Send Pull Request](#send-pull-request)
   * [Delete the Branch](#delete-the-branch)
+  * [Fetch a Branch](#fetch-the-branch)
   * [Done!](#done-)
 - [Congrats, you've contributed to Why Not Earth!](#congrats--you-ve-contributed-to-why-not-earth-)
 - [EXTRA Vue and Tailwind CSS Resources](#extra)
@@ -390,6 +391,25 @@ Goodbye, _change-name_. Goodbye.
 
 Here's an example of me deleting a branch I misspelled. 
 ![image](https://user-images.githubusercontent.com/5694308/67066818-4ff39100-f19e-11e9-9926-2d4ee6ecaf66.png)
+
+#Fetch
+
+Ok so now that you are GIT expert! You will have some point, for one reason or another, deleted the branch you are working on locally. That's great if you no longer need it.  However, at some point, possibly during a code review,  you'll be asked to make some changes to your code.  Great news, there's no better way to learn! Thank you, senior dev overlords!
+
+Instead of creating a new branch and pollute the git process environment with an unnecessary NEW branch,  use "fetch" to get the branch in question to push your changes to.  
+
+https://stackoverflow.com/questions/44770836/editing-a-branch-in-git
+
+In your local work directory enter:
+
+git fetch origin "branch name from github you wish to make changes to"
+git checkout "branch name from github you wish to make changes to"
+
+Then do your edits, follow steps previously covered in the guide(add & commit) and when finished do:
+
+git push origin "branch name from github you wish to make changes to"
+
+Tada!
 
 ## Done!
 You're officially done! Go look at your contribution and celebrate as you like. Chocolates, beer, champagne, puppies, the works. I usually take some time to pointlessly refresh the page and relish the fact that I did something useful. Happiest time of my life. Try it. 

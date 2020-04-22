@@ -392,7 +392,7 @@ Goodbye, _change-name_. Goodbye.
 Here's an example of me deleting a branch I misspelled. 
 ![image](https://user-images.githubusercontent.com/5694308/67066818-4ff39100-f19e-11e9-9926-2d4ee6ecaf66.png)
 
-#Fetch
+# Fetch
 
 Ok so now that you are GIT expert! You will have some point, for one reason or another, deleted the branch you are working on locally. That's great if you no longer need it.  However, at some point, possibly during a code review,  you'll be asked to make some changes to your code.  Great news, there's no better way to learn! Thank you, senior dev overlords!
 
